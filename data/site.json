@@ -1,0 +1,50 @@
+{
+  "siteTitle": "Buxton Hunt",
+  "tagline": "A welcoming countryside site for heritage, events, and local updates.",
+  "intro": {
+    "eyebrow": "Theme, intro, and dynamic JSON content",
+    "copy": "This starter site is ready for GitHub Pages and also works offline on a local laptop. When it is served over HTTP it loads live content from data/site.json, and when it is opened directly it falls back to the embedded JSON in index.html."
+  },
+  "theme": {
+    "accent": "#7b2f26",
+    "accentSoft": "#f2e3df",
+    "background": "#f7f1ea",
+    "surface": "#fffaf5",
+    "text": "#2d2219"
+  },
+  "pages": [
+    {
+      "id": "about",
+      "title": "About the Hunt",
+      "summary": "Introduce the organisation, its history, and the welcome visitors can expect.",
+      "content": [
+        "Use this page to explain the story behind Buxton Hunt and the values you want the site to convey.",
+        "Because the page is rendered from JSON, non-technical edits can focus on structured content instead of HTML."
+      ],
+      "highlights": ["Customisable theme", "GitHub Pages friendly", "Simple static hosting"]
+    },
+    {
+      "id": "calendar",
+      "title": "Season Calendar",
+      "summary": "Publish upcoming meets, social events, or countryside notices from one JSON file.",
+      "content": [
+        "Add dates, meeting points, and short descriptions to data/site.json to keep the calendar current.",
+        "The same structure works well for fixture lists, news updates, or supporter notices."
+      ],
+      "highlights": ["JSON-driven updates", "Single-page navigation", "Easy to preview locally"]
+    },
+    {
+      "id": "visit",
+      "title": "Plan a Visit",
+      "summary": "Share practical information for visitors, members, and supporters.",
+      "content": [
+        "List directions, expected etiquette, and seasonal guidance so guests know what to expect.",
+        "Update this section with whatever details best suit the live site once content is finalised."
+      ],
+      "highlights": ["Editable content blocks", "Responsive layout", "Works without a build step"]
+    }
+  ],
+  "footer": {
+    "copy": "Edit the content in data/site.json for live hosted builds, or open index.html directly for a self-contained offline preview."
+  }
+}
